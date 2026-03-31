@@ -1,4 +1,4 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, TouchableOpacity, View,} from 'react-native';
 import { FlatList } from 'react-native-web';
 
 export default function App() {
@@ -8,12 +8,15 @@ const tarefas =[
 {id:"1",titulo:"Aprender Git"},
 {id:"2",titulo:"Aprender fazer comit"},
 {id:"3",titulo:"Aprender utilizar o GitHub"},
+{id:"4",titulo:"Criar um novo commit"},
 
 ]
 
   return (
     <View style={styles.container}>
       <Text style={styles.titulo} >LISTA DE TAREFAS </Text>
+
+      <TouchableOpacity><text> ADICIONAR TAREFA </text></TouchableOpacity>
 
       <FlatList
       data={tarefas}
@@ -35,6 +38,7 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#1c779f' ,
     alignItems: 'center',
+    borderCurve: 'circular',
   },
 
   titulo:{
@@ -55,6 +59,18 @@ item:{
   borderRadius:5,
   color: 'black',
   
+},
+
+btnAdicionar:{ 
+   width:"90%",
+   backgroundColor:'purple',
+   margin:15, 
+   height: 10, 
+   borderRadius: 5, 
+   alignItems:'center', 
+   justifyContent:'center',
+   color: 'white'
+
 }
 });
  
